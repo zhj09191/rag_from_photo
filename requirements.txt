@@ -1,0 +1,11 @@
+﻿faiss-cpu
+numpy
+pandas
+pypdf
+python-docx
+requests
+beautifulsoup4
+sentence-transformers
+streamlit
+transformers
+torch
